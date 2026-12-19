@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="theme-color" content="#090d18"><title>Yasmin Voice</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header><div class="brand"><div class="logo">✦</div><div><b>YASMIN</b><small>VOICE ASSISTANT</small></div></div><button class="icon-btn" id="settingsBtn" aria-label="Settings">⚙</button></header>
+  <main>
+    <section class="hero"><div class="orb-wrap"><div class="orb"><span>✦</span></div><div class="ring r1"></div><div class="ring r2"></div></div><p class="eyebrow" id="status">YOUR AI COMPANION</p><h1>How can I help<br><em>you today?</em></h1><p class="sub">Speak naturally or type a message below.</p></section>
+    <section class="chat" id="chat"><div class="welcome"><span class="spark">✦</span><p>Hi! I'm Yasmin. Ask me anything, or say “open YouTube”.</p></div></section>
+    <div class="suggestions"><button data-prompt="Tell me something interesting">✨ Surprise me</button><button data-prompt="Help me plan my day">☀ Plan my day</button><button data-prompt="Explain a topic simply">💡 Explain something</button></div>
+  </main>
+  <footer><div class="composer"><input id="message" placeholder="Message Yasmin…" autocomplete="off"><button id="send" class="send">↑</button></div><button id="mic" class="mic"><span>🎙</span> Tap to speak</button><p class="footnote">AI can make mistakes. Check important information.</p></footer>
+</div>
+<div class="modal hidden" id="settings"><div class="panel"><div class="panel-head"><h2>Settings</h2><button id="closeSettings" class="icon-btn">✕</button></div><label for="apiKey">Gemini API key</label><input id="apiKey" type="password" placeholder="Paste your API key"><p class="hint">Stored privately on this device. Don't share your key or include it in screenshots.</p><button id="saveKey" class="primary">Save key</button><p class="hint">Voice recognition uses your device's speech service. App commands are limited to supported apps.</p></div></div>
+<script src="app.js"></script>
+</body></html>
