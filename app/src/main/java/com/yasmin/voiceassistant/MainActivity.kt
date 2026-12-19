@@ -86,7 +86,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
             }
             executor.execute {
                 try {
-                    val endpoint = URL("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent")
+                    val endpoint = URL("https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent")
                     val conn = (endpoint.openConnection() as HttpURLConnection).apply {
                         requestMethod = "POST"
                         connectTimeout = 20000
